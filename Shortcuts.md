@@ -1,3 +1,5 @@
+add to .bashrc from ~ directory
+
 source /home/<yur-username-here>/AA_GOLF/ws_golfsmart/devel/setup.bash
 cd /home/<your-username-here>/AA_GOLF/ws_golfsmart
 alias sim_init="roslaunch golf_smart t1_initialize.launch"

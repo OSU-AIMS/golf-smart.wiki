@@ -1,7 +1,7 @@
 Welcome to the golf-smart wiki!
 
 
-### Documentation
+### Where to Find Documentation
 
 See main [README.me](https://github.com/OSU-AIMS/golf-smart/blob/noetic/README.md) file for script documentation. 
 
